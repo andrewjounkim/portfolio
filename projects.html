@@ -190,6 +190,28 @@
       &nbsp;&nbsp;
       <a class="code-link" href="https://github.com/andrewjounkim/pressure-free-throw-mobile#readme" target="_blank" rel="noopener">Read the README ↗</a>
     </div>
+
+    <div class="meta-project detail-card shots">
+      <div class="eyebrow"><span class="tag" style="color:var(--eosin)"></span>Also a project · WebGL + live data visualization</div>
+      <h3>Protein Explorer</h3>
+      <div class="photo-strip">
+        <figure><img src="images/protein-explorer-select.jpg" alt="Protein Explorer showing ubiquitin as a 3D ribbon with isoleucine 23 selected, its dot highlighted on the Ramachandran plot, and a card explaining its two twist angles" loading="lazy"><figcaption>Click any amino acid, in 3D or on the plot, and it lights up in both, with a plain-English card and dials for its two twist angles.</figcaption></figure>
+        <figure><img src="images/protein-explorer-gfp.jpg" alt="Green fluorescent protein drawn as a rainbow ribbon barrel of sheet arrows, next to its Ramachandran plot and a summary of 51% sheet and 24% helix" loading="lazy"><figcaption>Green fluorescent protein in rainbow colours, blue at the start of the chain to red at the end, weaving up and down its barrel of sheets.</figcaption></figure>
+        <figure><img src="images/protein-explorer-twist.jpg" alt="The What's a twist angle? playground: four atoms with a slider set to minus 60 degrees and the angle measured as minus 60.0 degrees by the app's dihedral function" loading="lazy"><figcaption>A twist-angle playground: spin the last atom and watch the app's own <code>dihedral()</code> function measure the angle live.</figcaption></figure>
+      </div>
+      <p class="photo-hint">swipe for more →</p>
+      <p>Type in any protein's ID and see it in 3D, right next to its Ramachandran plot, a map of how every amino acid in the chain is twisted. The app downloads the structure live from the RCSB Protein Data Bank, reads the fixed-column file format, measures each amino acid's two twist (dihedral) angles with vector math, and sorts them into helix, sheet and loop regions. One shared selection links the views: click a dot or a piece of the ribbon and the same amino acid lights up in both. A Three.js ribbon cartoon, floating panels, a 5-step beginner tour and a comparison against the scientists' own labels make it understandable to someone with no biology background. Built for CMU 15-114's capstone project as a static site with no backend and no keys, with the math tested against ideal helices and strands built from known angles.</p>
+      <div class="stat-row">
+        <div class="stat"><b>Three.js</b><span>ribbon cartoon, picking</span></div>
+        <div class="stat"><b>RCSB PDB</b><span>live data, no key</span></div>
+        <div class="stat"><b>83 tests</b><span>CI + Pages deploy</span></div>
+      </div>
+      <a class="code-link" href="https://andrewjounkim.github.io/protein-explorer/" target="_blank" rel="noopener">Try it live ↗</a>
+      &nbsp;&nbsp;
+      <a class="code-link" href="https://github.com/andrewjounkim/protein-explorer" target="_blank" rel="noopener">View the code ↗</a>
+      &nbsp;&nbsp;
+      <a class="code-link" href="https://github.com/andrewjounkim/protein-explorer#readme" target="_blank" rel="noopener">Read the README ↗</a>
+    </div>
   </section>
 </main>
 
